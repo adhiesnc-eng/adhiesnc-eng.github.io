@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.adhiesnc_eng.twa",
-        "sha256_cert_fingerprints": ["10:F3:39:91:99:76:62:25:F4:21:CB:C3:10:AE:29:18:92:40:9D:7E:C2:07:8B:A7:3D:B1:24:F2:C7:0F:7A:30"]
+        "sha256_cert_fingerprints": ["96:90:3C:9E:0D:0A:A8:5E:4A:B9:FC:6E:52:69:93:77:64:8F:6F:36:48:80:D0:C2:0A:11:88:49:A0:19:ED:B3"]
       }
     }]
